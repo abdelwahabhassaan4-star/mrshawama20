@@ -1,0 +1,1849 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="shortcut icon" href="img/favicon.png" type="img/x-icon" />
+    <title>مستر شاورما الفحم</title>
+    <link href="./output.css" rel="stylesheet" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/remixicon@4.8.0/fonts/remixicon.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      body {
+        font-family: "Cairo", sans-serif;
+        background-attachment: fixed;
+        background-color: #ddd2c7;
+      }
+      .hero-slide {
+        transition: opacity 1s ease-in-out;
+      }
+    </style>
+  </head>
+
+  <body
+    class="text-slate-900 transition-colors duration-300"
+  >
+    <!--Headers-->
+    <header class="fixed top-0 z-50 w-full glass border-b border-orange-100">
+      <div
+        class="container mx-auto px-4 h-24 flex items-center justify-between"
+      >
+        <div class="flex items-center gap-4 group cursor-pointer">
+          <div
+            class="relative w-16 h-16 md:w-20 md:h-20 rounded-full overflow-hidden border-2 border-primary/20 shadow-lg group-hover:scale-105 transition-transform duration-300 bg-white flex items-center justify-center"
+          >
+            <img
+              src="img/1-Logo/MrShawrmaAlfahm_Logo.png"
+              alt="Logo"
+              class="w-full h-full object-contain"
+            />
+          </div>
+          <div>
+            <h1 class="text-2xl md:text-3xl font-black text-primary dark:text-amber-500  uppercase">
+              مستر شاورما الفحم
+            </h1>
+            <p class="text-xs md:text-sm text-slate-500">كل ما يخص سندوتشات الشاورما والبرجر والبطاطس</p>
+          </div>
+        </div>
+        <div class="flex items-center gap-4">
+          <div
+            id="navMenu"
+            class="hidden md:flex items-center gap-2 text-slate-700 bg-orange-100/50 px-4 py-2 rounded-full border border-orange-200"
+          >
+            <span class="text-primary text-xl dark:text-amber-500">
+              <i class="ri-alarm-line"></i
+            ></span>
+            <span class="font-bold">يومياً: من 04:00 عصراً الى 04:00 صباحاً</span>
+          </div>
+         <div class="flex items-center gap-3 md:gap-5">
+        <!-- أيقونة تيك توك -->
+        <a 
+          href="https://www.tiktok.com/@user150579619115?_r=1&_t=ZS-93rxj1Xemer" 
+          target="_blank" 
+          rel="noopener noreferrer"
+          class="text-primary text-2xl dark:text-amber-500 hover:scale-110 transition-transform"
+          aria-label="Tiktok"
+        >
+          <i class="ri-tiktok-line text-xl"></i>
+        </a>
+        <!-- أيقونة مشاركة الموقع (واتساب) -->
+        <a 
+          id="shareBtn"
+          title="مشاركة المنيو"
+          rel="noopener noreferrer"
+          class="text-primary text-2xl dark:text-amber-500 hover:scale-110 transition-transform"
+          aria-label="Share Location on WhatsApp"
+        >
+          <i class="ri-share-forward-line"></i>
+        </a>
+        <!-- تبديل الوضع الليلي -->
+        <!-- <i class="ri-moon-line cursor-pointer text-primary text-2xl dark:text-amber-500" id="theme-toggle"></i> -->
+        <!-- مواعيد العمل (للموبايل) -->
+        <div class="relative md:hidden">
+          <button
+            id="alarmBtn"
+            onclick="toggleAlarmDropdown()"
+            class="text-primary text-2xl focus:outline-none"
+            aria-label="مواعيد العمل"
+          >
+            <i class="ri-alarm-line"></i>
+          </button>
+          <!-- القائمة المنسدلة للمواعيد -->
+          <div id="alarmDropdown" class="hidden absolute left-0 mt-3 w-64 bg-white rounded-xl shadow-lg border border-orange-200 p-4 text-center z-50">
+            <p class="text-xs text-slate-500 mb-1">مواعيد العمل</p>
+            <p class="font-bold text-slate-700">يومياً: من 04:00 عصراً الى 04:00 صباحاً</p>
+          </div>
+        </div>
+         </div>
+      </div>
+  </div>
+</header>
+
+    <!--Home Section-->
+    <section class="pt-24">
+      <div
+        class="container p-8 lg:p-14 flex flex-col items-center gap-10 mx-auto md:flex-row"
+      >
+        <div
+          class="md:basis-1/2 md:text-start lg:basis-3/5 space-y-6 text-right w-full"
+        >
+          <h1 class="text-5xl md:text-7xl font-black leading-tight dark:text-white">
+            نرحب بكم فى مطعم<br />
+            <span class="text-primary relative inline-block mt-0.5 dark:text-amber-600">
+              مستر شاورما الفحم
+              <div
+                class="absolute -bottom-3 left-0 w-full h-2 bg-accent dark:bg-amber-50 rounded-full"
+              ></div>
+            </span>
+          </h1>
+          <p class="text-xl text-slate-600 leading-relaxed max-w-xl ml-auto">
+           نكهات أصيلة…شاورما طازجة، برجر مميز، بطاطس مقرمشة طعم يرجعك من أول لقمة ✨
+          </p>
+          <div
+            class="text-base flex items-center justify-center gap-4 mt-2 md:justify-start md:gap-20"
+          >
+            <div class="text-center">
+              <i class="fa-solid fa-utensils text-primary dark:text-amber-600 text-4xl"></i>
+              <br />
+              سفرتكم أطيب في كل وقت
+            </div>
+            <div class="text-center">
+              <i class="fa-solid fa-droplet text-primary dark:text-amber-600 text-4xl"></i>
+              <br />
+              طعم يحكي قصة الأصالة
+            </div>
+            <div class="text-center">
+              <i class="fa-brands fa-envira text-primary dark:text-amber-600 text-4xl"></i>
+              <br />
+              أطيب الوصفات
+            </div>
+          </div>
+        </div>
+        <div
+          class="relative md:basis-1/2 lg:basis-2/5 w-full h-[350px] md:h-[500px] rounded-3xl overflow-hidden shadow-2xl border-4 border-white/50"
+        >
+          <!-- الصور -->
+          <img
+            id="slide-0"
+            class="hero-slide absolute inset-0 w-full h-full object-cover opacity-100"
+            src="img/Slides/Slide_1.png"
+          />
+          <img
+            id="slide-1"
+            class="hero-slide absolute inset-0 w-full h-full object-cover opacity-0"
+            src="img/Slides/Slide_2.png"
+          />
+          <img
+            id="slide-2"
+            class="hero-slide absolute inset-0 w-full h-full object-cover opacity-0"
+            src="img/Slides/Slide_3.png"
+          />
+
+          <!-- Overlay -->
+          <div
+            class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent flex items-end p-8"
+          >
+            <div class="text-white">
+              <h3 id="heroTitle" class="text-3xl font-bold">
+                مشاوي على الفحم فاخرة
+              </h3>
+              <p id="heroDesc" class="text-white/80 text-lg">
+                أجود أنواع شاورما الفراخ الطازجة
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!--Menu Section-->
+    <section id="menu" class="container mx-auto px-4 py-4">
+      <div class="text-center space-y-3">
+        <h2 class="text-3xl font-black text-primary">قائمة الطعام</h2>
+        <div class="h-1.5 w-20 bg-accent mx-auto rounded-full"></div>
+        <div class="tabs_wrap_sticky">
+        <div class="tabs_wrap">
+          <ul class="tabs_list">
+            <li data-tabs="all" class="btn active">جميع الفئات</li>
+            <li data-tabs="sandwich" class="btn">🥪 السندوتشات S</li>
+            <li data-tabs="dishes" class="btn">🍽️الصحون D</li>
+            <li data-tabs="food" class="btn">🍱 الوجبات M</li>
+            <li data-tabs="burger" class="btn">🍔 البرجر B</li>
+            <li data-tabs="potatos" class="btn">🍟 البطاطس T</li>
+            <li data-tabs="katchep" class="btn">🥣 الصوصات A</li>
+            <li data-tabs="beverage" class="btn">☕ المشروبات R</li>
+          </ul>
+        </div>
+        </div>
+       
+        <div>
+          <ul class="grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-4">
+            <!-- كارد الوجبة -->
+
+            <!--السندوتشات-->
+            <li class="card-food list-none item_wrap sandwich">
+              <div class="food-image-container">
+                <img src="img/S السندوتشات/S1.png" alt="شاورما صغير" class="food-image" />
+              </div>
+              <div class="food-info-container">
+                <span class="food-code-tag">كود : S1</span>
+                <h3 class="food-title">شاورما صغير</h3>
+                <p class="food-desc">
+                  شاورما دجاج مع البطاطس والصوصات والزلطه
+                </p>
+                <div class="price-section">
+                  <div class="price-box w-full">
+                    <div class="flex items-center justify-start">
+                      <span class="price-current">5</span>
+                      <span class="price-currency">ريال</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </li>
+
+            <li class="card-food list-none item_wrap sandwich">
+              <div class="food-image-container">
+                <img src="img/S السندوتشات/S2.png" alt="شاورما صغير جبن" class="food-image" />
+              </div>
+              <div class="food-info-container">
+                <span class="food-code-tag">كود : S2</span>
+                <h3 class="food-title">شاورما صغير جبن</h3>
+                <p class="food-desc">
+                  شاورما دجاج مع البطاطس والصوصات والزلطه
+                </p>
+                <div class="price-section">
+                  <div class="price-box w-full">
+                    <div class="flex items-center justify-start">
+                      <span class="price-current">6</span>
+                      <span class="price-currency">ريال</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </li>
+
+            <li class="card-food list-none item_wrap sandwich">
+              <div class="food-image-container">
+                <img src="img/S السندوتشات/S3.png" alt="شاورما صاروخ عادي" class="food-image" />
+              </div>
+              <div class="food-info-container">
+                <span class="food-code-tag">كود : S3</span>
+                <h3 class="food-title">شاورما صاروخ عادي</h3>
+                <p class="food-desc">
+                  شاورما دجاج مع البطاطس والصوصات والزلطه
+                </p>
+                <div class="price-section">
+                  <div class="price-box w-full">
+                    <div class="flex items-center justify-start">
+                      <span class="price-current">9</span>
+                      <span class="price-currency">ريال</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </li>
+
+            <li class="card-food list-none item_wrap sandwich">
+              <div class="food-image-container">
+                <img src="img/S السندوتشات/S4.png" alt="شاورما صاروخ جبن" class="food-image" />
+              </div>
+              <div class="food-info-container">
+                <span class="food-code-tag">كود : S4</span>
+                <h3 class="food-title">شاورما صاروخ جبن</h3>
+                <p class="food-desc">
+                  شاورما دجاج مع البطاطس والصوصات والزلطه
+                </p>
+                <div class="price-section">
+                  <div class="price-box w-full">
+                    <div class="flex items-center justify-start">
+                      <span class="price-current">10</span>
+                      <span class="price-currency">ريال</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </li>
+
+            <li class="card-food list-none item_wrap sandwich">
+              <div class="food-image-container">
+                <img src="img/S السندوتشات/S5.png" alt="شاورما صاروخ جبنتين" class="food-image" />
+              </div>
+              <div class="food-info-container">
+                <span class="food-code-tag">كود : S5</span>
+                <h3 class="food-title">شاورما صاروخ جبنتين</h3>
+                <p class="food-desc">
+                  شاورما دجاج مع البطاطس والصوصات والزلطه والاجبان اللذيذ
+                </p>
+                <div class="price-section">
+                  <div class="price-box w-full">
+                    <div class="flex items-center justify-start">
+                      <span class="price-current">11</span>
+                      <span class="price-currency">ريال</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </li>
+            
+            <li class="card-food list-none item_wrap sandwich">
+              <div class="food-image-container">
+                <img src="img/S السندوتشات/S6.png" alt="شاورما صاروخ جبن شرائح" class="food-image" />
+              </div>
+              <div class="food-info-container">
+                <span class="food-code-tag">كود : S6</span>
+                <h3 class="food-title">شاورما صاروخ جبن شرائح</h3>
+                <p class="food-desc">
+                  شاورما دجاج مع البطاطس والصوصات والزلطه
+                </p>
+                <div class="price-section">
+                  <div class="price-box w-full">
+                    <div class="flex items-center justify-start">
+                      <span class="price-current">10</span>
+                      <span class="price-currency">ريال</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </li>
+            
+            <li class="card-food list-none item_wrap sandwich">
+              <div class="food-image-container">
+                <img src="img/S السندوتشات/S7.png" alt="شاورما صاروخ مستر شاورما الفحم" class="food-image" />
+              </div>
+              <div class="food-info-container">
+                <span class="food-code-tag">كود : S7</span>
+                <h3 class="food-title">شاورما صاروخ مستر شاورما الفحم</h3>
+                <p class="food-desc">
+                  شاورما دجاج مع البطاطس والصوصات والزلطه والاجبان اللذيذ
+                </p>
+                <div class="price-section">
+                  <div class="price-box w-full">
+                    <div class="flex items-center justify-start">
+                      <span class="price-current">11</span>
+                      <span class="price-currency">ريال</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </li>
+            
+            <li class="card-food list-none item_wrap sandwich">
+              <div class="food-image-container">
+                <img src="img/S السندوتشات/S8.png" alt="شاورما صاروخ مستر شاورما الفحم" class="food-image" />
+              </div>
+              <div class="food-info-container">
+                <span class="food-code-tag">كود : S8</span>
+                <h3 class="food-title">شاورما صاروخ مستر شاورما الفحم</h3>
+                <p class="food-desc">
+                  قطع زنجر مع البطاطس والصوصات والزلطه
+                </p>
+                <div class="price-section">
+                  <div class="price-box w-full">
+                    <div class="flex items-center justify-start">
+                      <span class="price-current">9</span>
+                      <span class="price-currency">ريال</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </li>
+
+            <li class="card-food list-none item_wrap sandwich">
+              <div class="food-image-container">
+                <img src="img/S السندوتشات/S9.png" alt="صاروخ زنجر جبن" class="food-image" />
+              </div>
+              <div class="food-info-container">
+                <span class="food-code-tag">كود : S9</span>
+                <h3 class="food-title">صاروخ زنجر جبن</h3>
+                <p class="food-desc">
+                  قطع زنجر مع البطاطس والصوصات والزلطه
+                </p>
+                <div class="price-section">
+                  <div class="price-box w-full">
+                    <div class="flex items-center justify-start">
+                      <span class="price-current">10</span>
+                      <span class="price-currency">ريال</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </li>
+
+            <li class="card-food list-none item_wrap sandwich">
+              <div class="food-image-container">
+                <img src="img/S السندوتشات/S10.png" alt="شاورما صاروخ دنمامت" class="food-image" />
+              </div>
+              <div class="food-info-container">
+                <span class="food-code-tag">كود : S10</span>
+                <h3 class="food-title">شاورما صاروخ دنمامت</h3>
+                <p class="food-desc">
+                  شاورما دجاج مع البطاطس والصوصات والزلطه وصوص الفرنسية
+                </p>
+                <div class="price-section">
+                  <div class="price-box w-full">
+                    <div class="flex items-center justify-start">
+                      <span class="price-current">10</span>
+                      <span class="price-currency">ريال</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </li>
+
+             <!--Dishes الصحون-->
+            <li class="card-food list-none item_wrap dishes">
+              <div class="food-image-container">
+                <img src="img/D الصحون/D1.png" alt="صحن عربي صغير" class="food-image" />
+              </div>
+              <div class="food-info-container">
+                <span class="food-code-tag">كود : D1</span>
+                <h3 class="food-title">صحن عربي صغير</h3>
+                <p class="food-desc">
+                  الخبز الصاج مع ٨ قطعه الشاورما والبطاطس والصوص والمخلل
+                </p>
+                <div class="price-section">
+                  <div class="price-box w-full">
+                    <div class="flex items-center justify-start">
+                      <span class="price-current">15</span>
+                      <span class="price-currency">ريال</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </li>
+           
+            <li class="card-food list-none item_wrap dishes">
+              <div class="food-image-container">
+                <img src="img/D الصحون/D2.png" alt="صحن شاورما عربي وسط" class="food-image" />
+              </div>
+              <div class="food-info-container">
+                <span class="food-code-tag">كود : D2</span>
+                <h3 class="food-title">صحن شاورما عربي وسط</h3>
+                <p class="food-desc">
+                  الخبز المقطع مع ١٢ شاورما والصوص والمخلل البطاطس
+                </p>
+                <div class="price-section">
+                  <div class="price-box w-full">
+                    <div class="flex items-center justify-start">
+                      <span class="price-current">20</span>
+                      <span class="price-currency">ريال</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </li>
+
+            <li class="card-food list-none item_wrap dishes">
+              <div class="food-image-container">
+                <img src="img/D الصحون/D3.png" alt="شاورما عربي كبير" class="food-image" />
+              </div>
+              <div class="food-info-container">
+                <span class="food-code-tag">كود : D3</span>
+                <h3 class="food-title">شاورما عربي كبير</h3>
+                <p class="food-desc">
+                  الخبز الصاج مع ١٦ قطعه شاورما  والصوص والمخل وصحن البطاطس
+                </p>
+                <div class="price-section">
+                  <div class="price-box w-full">
+                    <div class="flex items-center justify-start">
+                      <span class="price-current">25</span>
+                      <span class="price-currency">ريال</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </li>
+
+            <li class="card-food list-none item_wrap dishes">
+              <div class="food-image-container">
+                <img src="img/D الصحون/D4.png" alt="شاورما مكسيكي صغير" class="food-image" />
+              </div>
+              <div class="food-info-container">
+                <span class="food-code-tag">كود : D4</span>
+                <h3 class="food-title">شاورما مكسيكي صغير</h3>
+                <p class="food-desc">
+                  الخبز الصاج مع الشاورما المقطعه دجاج وسبايسي والبطاطس والصوص والمخلل
+                </p>
+                <div class="price-section">
+                  <div class="price-box w-full">
+                    <div class="flex items-center justify-start">
+                      <span class="price-current">15</span>
+                      <span class="price-currency">ريال</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </li>
+
+            <li class="card-food list-none item_wrap dishes">
+              <div class="food-image-container">
+                <img src="img/D الصحون/D5.png" alt="شاورما مكسيكي كبير" class="food-image" />
+              </div>
+              <div class="food-info-container">
+                <span class="food-code-tag">كود : D5</span>
+                <h3 class="food-title">شاورما مكسيكي كبير</h3>
+                <p class="food-desc">
+                  الخبز الصاج مع ١٦ قطعه شاورما وسباسي والصوص والمخل وصحن البطاطس
+                </p>
+                <div class="price-section">
+                  <div class="price-box w-full">
+                    <div class="flex items-center justify-start">
+                      <span class="price-current">25</span>
+                      <span class="price-currency">ريال</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </li>
+
+            <li class="card-food list-none item_wrap dishes">
+              <div class="food-image-container">
+                <img src="img/D الصحون/D6.png" alt="صحن شاورما شرائح" class="food-image" />
+              </div>
+              <div class="food-info-container">
+                <span class="food-code-tag">كود : D6</span>
+                <h3 class="food-title">صحن شاورما شرائح</h3>
+                <p class="food-desc">
+                  طبق يحتوي على شرائح الدجاج الذيذه والبطاطس والصوص والمخلل والخس
+                </p>
+                <div class="price-section">
+                  <div class="price-box w-full">
+                    <div class="flex items-center justify-start">
+                      <span class="price-current">30</span>
+                      <span class="price-currency">ريال</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </li>
+
+            <li class="card-food list-none item_wrap dishes">
+              <div class="food-image-container">
+                <img src="img/D الصحون/D7.png" alt="صحن شاورما عرائسي" class="food-image" />
+              </div>
+              <div class="food-info-container">
+                <span class="food-code-tag">كود : D7</span>
+                <h3 class="food-title">صحن شاورما عرائسي</h3>
+                <p class="food-desc">
+                  الخبز الصاج مع ٨ قطعه الشاورما  والبطاطس والصوص المرسوشه والمخلل
+                </p>
+                <div class="price-section">
+                  <div class="price-box w-full">
+                    <div class="flex items-center justify-start">
+                      <span class="price-current">18</span>
+                      <span class="price-currency">ريال</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </li>
+
+
+            <li class="card-food list-none item_wrap dishes">
+              <div class="food-image-container">
+                <img src="img/D الصحون/D9.png" alt="كوب شاورما كبير" class="food-image" />
+              </div>
+              <div class="food-info-container">
+                <span class="food-code-tag">كود : D9</span>
+                <h3 class="food-title">كوب شاورما كبير</h3>
+                <p class="food-desc">
+                  كوب يحتوي على شرائح شاورما مع بطاطس والخس والصوص
+                </p>
+                <div class="price-section">
+                  <div class="price-box w-full">
+                    <div class="flex items-center justify-start">
+                      <span class="price-current">20</span>
+                      <span class="price-currency">ريال</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </li>
+
+            <li class="card-food list-none item_wrap dishes">
+              <div class="food-image-container">
+                <img src="img/D الصحون/D10.png" alt="كوب شاورما صغير" class="food-image" />
+              </div>
+              <div class="food-info-container">
+                <span class="food-code-tag">كود : D10</span>
+                <h3 class="food-title">كوب شاورما صغير</h3>
+                <p class="food-desc">
+                  كوب يحتوي على شرائح شاورما مع بطاطس والخس والصوص
+                </p>
+                <div class="price-section">
+                  <div class="price-box w-full">
+                    <div class="flex items-center justify-start">
+                      <span class="price-current">15</span>
+                      <span class="price-currency">ريال</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </li>
+
+            <!--الوجبات-->
+            <!--<li class="card-food list-none item_wrap food">
+              <div class="badge-promo">خصم حصري</div>
+              <div class="food-image-container">
+                <img
+                  src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=800"
+                  alt="كباب"
+                  class="food-image"
+                />
+              </div>
+              <div class="food-info-container">
+                <span class="food-code-tag">كود : 001</span>
+                <h3 class="food-title">كباب مستر شاورما الفحم</h3>
+                <p class="food-desc">
+                  أسياخ لحم البلدي المتبلة بخلطتنا السرية، تقدم مع أرز بسمتي
+                  وسلطة خضراء
+                </p>
+                <div class="price-section">
+                  <div class="price-box w-full">
+                    <div class="flex items-center justify-start">
+                      <span class="price-current">99</span>
+                      <span class="price-currency">ريال</span>
+                    </div>
+                    <div class="price-old-container">
+                      <span class="save-badge">وفر 15%</span>
+                      <span class="price-old">120 ريال</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </li>-->
+            
+            <li class="card-food list-none item_wrap food">
+              <div class="food-image-container">
+                <img src="img/M الوجبات/M1.png" alt="وجبة مستر شاورما الفحم" class="food-image" />
+              </div>
+              <div class="food-info-container">
+                <span class="food-code-tag">كود : M1</span>
+                <h3 class="food-title">وجبة مستر شاورما الفحم</h3>
+                <p class="food-desc">
+                  الخبز الصاج مع الشاورما المقطعه الصوصات والبطاطس والاجبان اللذيذ و المشروب
+                </p>
+                <div class="price-section">
+                  <div class="price-box w-full">
+                    <div class="flex items-center justify-start">
+                      <span class="price-current">20</span>
+                      <span class="price-currency">ريال</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </li>
+
+            <li class="card-food list-none item_wrap food">
+              <div class="food-image-container">
+                <img src="img/M الوجبات/M2.png" alt="وجبة شاورما صاروخ" class="food-image" />
+              </div>
+              <div class="food-info-container">
+                <span class="food-code-tag">كود : M2</span>
+                <h3 class="food-title">وجبة شاورما صاروخ</h3>
+                <p class="food-desc">
+                  الخبز المقطوع مع شاورما والصوص والزلطه البطاطس والمشروب
+                </p>
+                <div class="price-section">
+                  <div class="price-box w-full">
+                    <div class="flex items-center justify-start">
+                      <span class="price-current">17</span>
+                      <span class="price-currency">ريال</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </li>
+            
+            <li class="card-food list-none item_wrap food">
+              <div class="food-image-container">
+                <img src="img/M الوجبات/M3.png" alt="وجبة شاورما عرائسي" class="food-image" />
+              </div>
+              <div class="food-info-container">
+                <span class="food-code-tag">كود : M3</span>
+                <h3 class="food-title">وجبة شاورما عرائسي</h3>
+                <p class="food-desc">
+                  الخبز الصاج مع ٨قطعه الشاورما  والبطاطس والصوص المرسوشه والمخلل والمشروب
+                </p>
+                <div class="price-section">
+                  <div class="price-box w-full">
+                    <div class="flex items-center justify-start">
+                      <span class="price-current">20</span>
+                      <span class="price-currency">ريال</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </li>
+
+            <li class="card-food list-none item_wrap food">
+              <div class="food-image-container">
+                <img src="img/M الوجبات/M4.png" alt="وجبة شاورما دجاج" class="food-image" />
+              </div>
+              <div class="food-info-container">
+                <span class="food-code-tag">كود : M4</span>
+                <h3 class="food-title">وجبة شاورما دجاج</h3>
+                <p class="food-desc">
+                  الخبز المقطع مع شاورما والصوص والمخلل البطاطس والمشروب
+                </p>
+                <div class="price-section">
+                  <div class="price-box w-full">
+                    <div class="flex items-center justify-start">
+                      <span class="price-current">17</span>
+                      <span class="price-currency">ريال</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </li>
+
+            <li class="card-food list-none item_wrap food">
+              <div class="food-image-container">
+                <img src="img/M الوجبات/M5.png" alt="وجبة شاورما دبل" class="food-image" />
+              </div>
+              <div class="food-info-container">
+                <span class="food-code-tag">كود : M5</span>
+                <h3 class="food-title">وجبة شاورما دبل</h3>
+                <p class="food-desc">
+                  الخبز المقطع مع ١٦ قطعه شاورما  والصوص والمخلل البطاطس والمشروب
+                </p>
+                <div class="price-section">
+                  <div class="price-box w-full">
+                    <div class="flex items-center justify-start">
+                      <span class="price-current">30</span>
+                      <span class="price-currency">ريال</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </li>
+
+            <li class="card-food list-none item_wrap food">
+              <div class="food-image-container">
+                <img src="img/M الوجبات/M6.png" alt="وجبة شاورما صغير" class="food-image" />
+              </div>
+              <div class="food-info-container">
+                <span class="food-code-tag">كود : M6</span>
+                <h3 class="food-title">وجبة شاورما صغير</h3>
+                <p class="food-desc">
+                  الخبز المقطع مع شاورما والصوص والزلطه البطاطس والمشروب
+                </p>
+                <div class="price-section">
+                  <div class="price-box w-full">
+                    <div class="flex items-center justify-start">
+                      <span class="price-current">12</span>
+                      <span class="price-currency">ريال</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </li>
+
+            <li class="card-food list-none item_wrap food">
+              <div class="food-image-container">
+                <img src="img/M الوجبات/M7.png" alt="وجبة شاورما دجاج" class="food-image" />
+              </div>
+              <div class="food-info-container">
+                <span class="food-code-tag">كود : M7</span>
+                <h3 class="food-title">وجبة شاورما دجاج</h3>
+                <p class="food-desc">
+                  الخبز المقطع مع شاورما والصوص والمخلل البطاطس والمشروب
+                </p>
+                <div class="price-section">
+                  <div class="price-box w-full">
+                    <div class="flex items-center justify-start">
+                      <span class="price-current">17</span>
+                      <span class="price-currency">ريال</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </li>
+
+            <li class="card-food list-none item_wrap food">
+              <div class="food-image-container">
+                <img src="img/M الوجبات/M8.png" alt="وجبة مكسكي" class="food-image" />
+              </div>
+              <div class="food-info-container">
+                <span class="food-code-tag">كود : M8</span>
+                <h3 class="food-title">وجبة مكسكي</h3>
+                <p class="food-desc">
+                  الخبز المقطع مع شاورما والصوص وسبايسي والمخلل البطاطس والمشروب
+                </p>
+                <div class="price-section">
+                  <div class="price-box w-full">
+                    <div class="flex items-center justify-start">
+                      <span class="price-current">20</span>
+                      <span class="price-currency">ريال</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </li>
+
+            <li class="card-food list-none item_wrap food">
+              <div class="food-image-container">
+                <img src="img/M الوجبات/M9.png" alt="وجبة زنجر" class="food-image" />
+              </div>
+              <div class="food-info-container">
+                <span class="food-code-tag">كود : M9</span>
+                <h3 class="food-title">وجبة زنجر</h3>
+                <p class="food-desc">
+                  الخبز المقطوع مع الزنجر والبطاطس والصوص والمخلل والمشروب
+                </p>
+                <div class="price-section">
+                  <div class="price-box w-full">
+                    <div class="flex items-center justify-start">
+                      <span class="price-current">17</span>
+                      <span class="price-currency">ريال</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </li>
+
+            <li class="card-food list-none item_wrap food">
+              <div class="food-image-container">
+                <img src="img/M الوجبات/M10.png" alt="وجبة برجر شاورما" class="food-image" />
+              </div>
+              <div class="food-info-container">
+                <span class="food-code-tag">كود : M10</span>
+                <h3 class="food-title">وجبة برجر شاورما</h3>
+                <p class="food-desc">
+                  خبز البرجر مع شاورما والصوص و السلطة والبطاطس والمشروب
+                </p>
+                <div class="price-section">
+                  <div class="price-box w-full">
+                    <div class="flex items-center justify-start">
+                      <span class="price-current">15</span>
+                      <span class="price-currency">ريال</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </li>
+
+            <li class="card-food list-none item_wrap food">
+              <div class="food-image-container">
+                <img src="img/M الوجبات/M11.png" alt="وجبة برجر دجاج" class="food-image" />
+              </div>
+              <div class="food-info-container">
+                <span class="food-code-tag">كود : M11</span>
+                <h3 class="food-title">وجبة برجر دجاج</h3>
+                <p class="food-desc">
+                  الخبز البرجر مع برجر دجاج والصوص والجبن والزلطه البطاطس والمشروب
+                </p>
+                <div class="price-section">
+                  <div class="price-box w-full">
+                    <div class="flex items-center justify-start">
+                      <span class="price-current">15</span>
+                      <span class="price-currency">ريال</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </li>
+
+            <li class="card-food list-none item_wrap food">
+              <div class="food-image-container">
+                <img src="img/M الوجبات/M12.png" alt="وجبة برجر دجاج دبل" class="food-image" />
+              </div>
+              <div class="food-info-container">
+                <span class="food-code-tag">كود : M12</span>
+                <h3 class="food-title">وجبة برجر دجاج دبل</h3>
+                <p class="food-desc">
+                  الخبز البرجر مع قطعتين دجاج ودبل جبن والبطاطس والصوص والمشروب
+                </p>
+                <div class="price-section">
+                  <div class="price-box w-full">
+                    <div class="flex items-center justify-start">
+                      <span class="price-current">18</span>
+                      <span class="price-currency">ريال</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </li>
+
+            <li class="card-food list-none item_wrap food">
+              <div class="food-image-container">
+                <img src="img/M الوجبات/M13.png" alt="وجبة برجر زنجر" class="food-image" />
+              </div>
+              <div class="food-info-container">
+                <span class="food-code-tag">كود : M13</span>
+                <h3 class="food-title">وجبة برجر زنجر</h3>
+                <p class="food-desc">
+                  الخبز البرجر مع دجاج زنجر والجبن والصوص البطاطس والمشروب
+                </p>
+                <div class="price-section">
+                  <div class="price-box w-full">
+                    <div class="flex items-center justify-start">
+                      <span class="price-current">17</span>
+                      <span class="price-currency">ريال</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </li>
+
+            <li class="card-food list-none item_wrap food">
+              <div class="food-image-container">
+                <img src="img/M الوجبات/M14.png" alt="وجبة برجر زنجر" class="food-image" />
+              </div>
+              <div class="food-info-container">
+                <span class="food-code-tag">كود : M14</span>
+                <h3 class="food-title">وجبة برجر زنجر</h3>
+                <p class="food-desc">
+                  خبز البرجر مع قطعتين دجاج زنجر وقطعتين جبن والصوص البطاطس والمشروب
+                </p>
+                <div class="price-section">
+                  <div class="price-box w-full">
+                    <div class="flex items-center justify-start">
+                      <span class="price-current">20</span>
+                      <span class="price-currency">ريال</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </li>
+
+            <li class="card-food list-none item_wrap food">
+              <div class="food-image-container">
+                <img src="img/M الوجبات/M15.png" alt="وجبة برجر لحم" class="food-image" />
+              </div>
+              <div class="food-info-container">
+                <span class="food-code-tag">كود : M15</span>
+                <h3 class="food-title">وجبة برجر لحم</h3>
+                <p class="food-desc">
+                  الخبز البرجر مع برجر لحم والجبن  والبطاطس والصوص والمشروب
+                </p>
+                <div class="price-section">
+                  <div class="price-box w-full">
+                    <div class="flex items-center justify-start">
+                      <span class="price-current">15</span>
+                      <span class="price-currency">ريال</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </li>
+
+            <li class="card-food list-none item_wrap food">
+              <div class="food-image-container">
+                <img src="img/M الوجبات/M15.png" alt="وجبة برجر لحم دبل" class="food-image" />
+              </div>
+              <div class="food-info-container">
+                <span class="food-code-tag">كود : M16</span>
+                <h3 class="food-title">وجبة برجر لحم دبل</h3>
+                <p class="food-desc">
+                  الخبز البرجر مع قطعتين برجر لحم والصوص ودبل جبن والبطاطس والمشروب
+                </p>
+                <div class="price-section">
+                  <div class="price-box w-full">
+                    <div class="flex items-center justify-start">
+                      <span class="price-current">18</span>
+                      <span class="price-currency">ريال</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </li>
+            
+            <!--البرجر B-->
+            <li class="card-food list-none item_wrap burger">
+              <div class="food-image-container">
+                <img src="img/B البرجر/B1.png" alt="برجر دجاج عادي" class="food-image" />
+              </div>
+              <div class="food-info-container">
+                <span class="food-code-tag">كود : B1</span>
+                <h3 class="food-title">برجر دجاج عادي</h3>
+                <p class="food-desc">
+                  خبز البرجر مع برجر دجاج والصوص والزلطه والجبن
+                  وسلطة خضراء
+                </p>
+                <div class="price-section">
+                  <div class="price-box w-full">
+                    <div class="flex items-center justify-start">
+                      <span class="price-current">7</span>
+                      <span class="price-currency">ريال</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </li>
+            
+            <li class="card-food list-none item_wrap burger">
+              <div class="food-image-container">
+                <img src="img/B البرجر/B2.png" alt="برجر دجاج دبل جبن" class="food-image" />
+              </div>
+              <div class="food-info-container">
+                <span class="food-code-tag">كود : B2</span>
+                <h3 class="food-title">برجر دجاج دبل جبن</h3>
+                <p class="food-desc">
+                  خبز البرجر مع برجر دجاج  والجبن ومع الصوص والسلطه والبطاطس
+                </p>
+                <div class="price-section">
+                  <div class="price-box w-full">
+                    <div class="flex items-center justify-start">
+                      <span class="price-current">8</span>
+                      <span class="price-currency">ريال</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </li>
+            
+            <li class="card-food list-none item_wrap burger">
+              <div class="food-image-container">
+                <img src="img/B البرجر/B3.png" alt="برجر دجاج دبل" class="food-image" />
+              </div>
+              <div class="food-info-container">
+                <span class="food-code-tag">كود : B3</span>
+                <h3 class="food-title">برجر دجاج دبل</h3>
+                <p class="food-desc">
+                  خبز البرجر مع قطعتين دجاج وقطعتين جبن والصوص السلطة والبطاطس
+                </p>
+                <div class="price-section">
+                  <div class="price-box w-full">
+                    <div class="flex items-center justify-start">
+                      <span class="price-current">13</span>
+                      <span class="price-currency">ريال</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </li>
+
+            <li class="card-food list-none item_wrap burger">
+              <div class="food-image-container">
+                <img src="img/B البرجر/B4.png" alt="برجر دجاج مستر شاورما الفحم" class="food-image" />
+              </div>
+              <div class="food-info-container">
+                <span class="food-code-tag">كود : B4</span>
+                <h3 class="food-title">برجر دجاج مستر شاورما الفحم</h3>
+                <p class="food-desc">
+                  خبز البرجر مع برجر دجاج والاجبان اللذيذ والصوص السلطة والبطاطس
+                </p>
+                <div class="price-section">
+                  <div class="price-box w-full">
+                    <div class="flex items-center justify-start">
+                      <span class="price-current">9</span>
+                      <span class="price-currency">ريال</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </li>
+
+            <li class="card-food list-none item_wrap burger">
+              <div class="food-image-container">
+                <img src="img/B البرجر/B5.png" alt="برجر شاورما" class="food-image" />
+              </div>
+              <div class="food-info-container">
+                <span class="food-code-tag">كود : B5</span>
+                <h3 class="food-title">برجر شاورما</h3>
+                <p class="food-desc">
+                  خبز البرجر مع شاورما والصوص السلطة والبطاطس
+                </p>
+                <div class="price-section">
+                  <div class="price-box w-full">
+                    <div class="flex items-center justify-start">
+                      <span class="price-current">10</span>
+                      <span class="price-currency">ريال</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </li>
+
+            <li class="card-food list-none item_wrap burger">
+              <div class="food-image-container">
+                <img src="img/B البرجر/B6.png" alt="برجر لحم عادي" class="food-image" />
+              </div>
+              <div class="food-info-container">
+                <span class="food-code-tag">كود : B6</span>
+                <h3 class="food-title">برجر لحم عادي</h3>
+                <p class="food-desc">
+                  خبز البرجر مع برجر لحم والصوص والسلطة جبن والبطاطس
+                </p>
+                <div class="price-section">
+                  <div class="price-box w-full">
+                    <div class="flex items-center justify-start">
+                      <span class="price-current">8</span>
+                      <span class="price-currency">ريال</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </li>
+
+            <li class="card-food list-none item_wrap burger">
+              <div class="food-image-container">
+                <img src="img/B البرجر/B7.png" alt="برجر لحم دبل جبن" class="food-image" />
+              </div>
+              <div class="food-info-container">
+                <span class="food-code-tag">كود : B7</span>
+                <h3 class="food-title">برجر لحم دبل جبن</h3>
+                <p class="food-desc">
+                  خبز البرجر برجر لحم والصوص والسلطة وجبن والبطاطس
+                </p>
+                <div class="price-section">
+                  <div class="price-box w-full">
+                    <div class="flex items-center justify-start">
+                      <span class="price-current">10</span>
+                      <span class="price-currency">ريال</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </li>
+
+            <li class="card-food list-none item_wrap burger">
+              <div class="food-image-container">
+                <img src="img/B البرجر/B8.png" alt="برجر لحم دبل" class="food-image" />
+              </div>
+              <div class="food-info-container">
+                <span class="food-code-tag">كود : B8</span>
+                <h3 class="food-title">برجر لحم دبل</h3>
+                <p class="food-desc">
+                  خبز البرجر مع قطعتين لحم وقطعتين جبن والصوص والسلطة والبطاطس
+                </p>
+                <div class="price-section">
+                  <div class="price-box w-full">
+                    <div class="flex items-center justify-start">
+                      <span class="price-current">15</span>
+                      <span class="price-currency">ريال</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </li>
+
+            <li class="card-food list-none item_wrap burger">
+              <div class="food-image-container">
+                <img src="img/B البرجر/B9.png" alt="برجر كرسبي" class="food-image" />
+              </div>
+              <div class="food-info-container">
+                <span class="food-code-tag">كود : B9</span>
+                <h3 class="food-title">برجر كرسبي</h3>
+                <p class="food-desc">
+                  خبز البرجر مع دجاج زنجر والجبن والصوص والسلطة والبطاطس
+                </p>
+                <div class="price-section">
+                  <div class="price-box w-full">
+                    <div class="flex items-center justify-start">
+                      <span class="price-current">9</span>
+                      <span class="price-currency">ريال</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </li>
+
+            <li class="card-food list-none item_wrap burger">
+              <div class="food-image-container">
+                <img src="img/B البرجر/B10.png" alt="برجر كرسبي دبل" class="food-image" />
+              </div>
+              <div class="food-info-container">
+                <span class="food-code-tag">كود : B10</span>
+                <h3 class="food-title">برجر كرسبي دبل</h3>
+                <p class="food-desc">
+                  خبز البرجر مع قطعتين دجاج زنجر وقطعتين جبن والصوص والسلطة والبطاطس
+                </p>
+                <div class="price-section">
+                  <div class="price-box w-full">
+                    <div class="flex items-center justify-start">
+                      <span class="price-current">15</span>
+                      <span class="price-currency">ريال</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </li>
+
+            <!--البطاطس T-->
+            <li class="card-food list-none item_wrap potatos">
+              <div class="food-image-container">
+                <img src="img/T البطاطس/T1.png" alt="تشكن فرايز بطاطس" class="food-image" />
+              </div>
+              <div class="food-info-container">
+                <span class="food-code-tag">كود : T1</span>
+                <h3 class="food-title">تشكن فرايز بطاطس</h3>
+                <p class="food-desc">
+                  اصابع البطاطس المقلية مع الدجاج والصوصات
+                </p>
+                <div class="price-section">
+                  <div class="price-box w-full">
+                    <div class="flex items-center justify-start">
+                      <span class="price-current">10</span>
+                      <span class="price-currency">ريال</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </li>
+            
+            <li class="card-food list-none item_wrap potatos">
+              <div class="food-image-container">
+                <img src="img/T البطاطس/T2.png" alt="بطاطس صغير" class="food-image" />
+              </div>
+              <div class="food-info-container">
+                <span class="food-code-tag">كود : T2</span>
+                <h3 class="food-title">بطاطس صغير</h3>
+                <p class="food-desc">
+                  اصابع البطاطس المقلية
+                </p>
+                <div class="price-section">
+                  <div class="price-box w-full">
+                    <div class="flex items-center justify-start">
+                      <span class="price-current">5</span>
+                      <span class="price-currency">ريال</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </li>
+
+            <li class="card-food list-none item_wrap potatos">
+              <div class="food-image-container">
+                <img src="img/T البطاطس/T3.png" alt="بطاطس صغير مبهر" class="food-image" />
+              </div>
+              <div class="food-info-container">
+                <span class="food-code-tag">كود : T3</span>
+                <h3 class="food-title">بطاطس صغير مبهر</h3>
+                <p class="food-desc">
+                  اصابع البطاطس المقلية المبهره
+                </p>
+                <div class="price-section">
+                  <div class="price-box w-full">
+                    <div class="flex items-center justify-start">
+                      <span class="price-current">6</span>
+                      <span class="price-currency">ريال</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </li>
+
+            <li class="card-food list-none item_wrap potatos">
+              <div class="food-image-container">
+                <img src="img/T البطاطس/T4.png" alt="بطاطس كبير" class="food-image" />
+              </div>
+              <div class="food-info-container">
+                <span class="food-code-tag">كود : T4</span>
+                <h3 class="food-title">بطاطس كبير</h3>
+                <p class="food-desc">
+                  صابع البطاطس المقلية
+                </p>
+                <div class="price-section">
+                  <div class="price-box w-full">
+                    <div class="flex items-center justify-start">
+                      <span class="price-current">10</span>
+                      <span class="price-currency">ريال</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </li>
+
+            <li class="card-food list-none item_wrap potatos">
+              <div class="food-image-container">
+                <img src="img/T البطاطس/T5.png" alt="بطاطس كبير مبهر" class="food-image" />
+              </div>
+              <div class="food-info-container">
+                <span class="food-code-tag">كود : T5</span>
+                <h3 class="food-title">بطاطس كبير مبهر</h3>
+                <p class="food-desc">
+                  اصابع البطاطس المقلية المبهره
+                </p>
+                <div class="price-section">
+                  <div class="price-box w-full">
+                    <div class="flex items-center justify-start">
+                      <span class="price-current">12</span>
+                      <span class="price-currency">ريال</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </li>
+
+            <li class="card-food list-none item_wrap potatos">
+              <div class="food-image-container">
+                <img src="img/T البطاطس/T6.png" alt="بطاطس كرسبي" class="food-image" />
+              </div>
+              <div class="food-info-container">
+                <span class="food-code-tag">كود : T6</span>
+                <h3 class="food-title">بطاطس كرسبي</h3>
+                <p class="food-desc">
+                  البطاطس الكرسبي المقرمش
+                </p>
+                <div class="price-section">
+                  <div class="price-box w-full">
+                    <div class="flex items-center justify-start">
+                      <span class="price-current">10</span>
+                      <span class="price-currency">ريال</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </li>
+
+            <li class="card-food list-none item_wrap potatos">
+              <div class="food-image-container">
+                <img src="img/T البطاطس/T7.png" alt="بطاطس صغير جبن" class="food-image" />
+              </div>
+              <div class="food-info-container">
+                <span class="food-code-tag">كود : T7</span>
+                <h3 class="food-title">بطاطس صغير جبن</h3>
+                <p class="food-desc">
+                  اصابع البطاطس المقلية مع الجبن
+                </p>
+                <div class="price-section">
+                  <div class="price-box w-full">
+                    <div class="flex items-center justify-start">
+                      <span class="price-current">7</span>
+                      <span class="price-currency">ريال</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </li>
+
+            <li class="card-food list-none item_wrap potatos">
+              <div class="food-image-container">
+                <img src="img/T البطاطس/T8.png" alt="بطاطس صغير جبن" class="food-image" />
+              </div>
+              <div class="food-info-container">
+                <span class="food-code-tag">كود : T8</span>
+                <h3 class="food-title">بطاطس صغير جبن</h3>
+                <p class="food-desc">
+                  اصابع البطاطس المقلية مع الجبن
+                </p>
+                <div class="price-section">
+                  <div class="price-box w-full">
+                    <div class="flex items-center justify-start">
+                      <span class="price-current">14</span>
+                      <span class="price-currency">ريال</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </li>
+
+            <li class="card-food list-none item_wrap potatos">
+              <div class="food-image-container">
+                <img src="img/T البطاطس/T9.png" alt="بطاطس لغويص" class="food-image" />
+              </div>
+              <div class="food-info-container">
+                <span class="food-code-tag">كود : T9</span>
+                <h3 class="food-title">بطاطس لغويص</h3>
+                <p class="food-desc">
+                  البطاطس المقلية مع الصوصات اللذيذه
+                </p>
+                <div class="price-section">
+                  <div class="price-box w-full">
+                    <div class="flex items-center justify-start">
+                      <span class="price-current">7</span>
+                      <span class="price-currency">ريال</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </li>
+
+            <!--الصوصات -->
+            <li class="card-food list-none item_wrap katchep">
+              <div class="food-image-container">
+                <img src="img/A الصوصات/A1.png" alt="صوص جبن شيدر" class="food-image" />
+              </div>
+              <div class="food-info-container">
+                <span class="food-code-tag">كود : A1</span>
+                <h3 class="food-title">صوص جبن شيدر</h3>
+                <p class="food-desc">
+                  
+                </p>
+                <div class="price-section">
+                  <div class="price-box w-full">
+                    <div class="flex items-center justify-start">
+                      <span class="price-current">2</span>
+                      <span class="price-currency">ريال</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </li>
+
+            <li class="card-food list-none item_wrap katchep">
+              <div class="food-image-container">
+                <img src="img/A الصوصات/A2.png" alt="صوص حراق" class="food-image" />
+              </div>
+              <div class="food-info-container">
+                <span class="food-code-tag">كود : A2</span>
+                <h3 class="food-title">صوص حراق</h3>
+                <p class="food-desc">
+                  
+                </p>
+                <div class="price-section">
+                  <div class="price-box w-full">
+                    <div class="flex items-center justify-start">
+                      <span class="price-current">2</span>
+                      <span class="price-currency">ريال</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </li>
+
+            <li class="card-food list-none item_wrap katchep">
+              <div class="food-image-container">
+                <img src="img/A الصوصات/A3.png" alt="صوص تتبيله فرنسيه" class="food-image" />
+              </div>
+              <div class="food-info-container">
+                <span class="food-code-tag">كود : A3</span>
+                <h3 class="food-title">صوث تتبيله فرنسيه</h3>
+                <p class="food-desc">
+                  
+                </p>
+                <div class="price-section">
+                  <div class="price-box w-full">
+                    <div class="flex items-center justify-start">
+                      <span class="price-current">2</span>
+                      <span class="price-currency">ريال</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </li>
+
+            <li class="card-food list-none item_wrap katchep">
+              <div class="food-image-container">
+                <img src="img/A الصوصات/A4.png" alt="صوص طحينه" class="food-image" />
+              </div>
+              <div class="food-info-container">
+                <span class="food-code-tag">كود : A4</span>
+                <h3 class="food-title">صوص طحينه</h3>
+                <p class="food-desc">
+                  
+                </p>
+                <div class="price-section">
+                  <div class="price-box w-full">
+                    <div class="flex items-center justify-start">
+                      <span class="price-current">2</span>
+                      <span class="price-currency">ريال</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </li>
+
+            <li class="card-food list-none item_wrap katchep">
+              <div class="food-image-container">
+                <img src="img/A الصوصات/A5.png" alt="صوص كاتشب" class="food-image" />
+              </div>
+              <div class="food-info-container">
+                <span class="food-code-tag">كود : A5</span>
+                <h3 class="food-title">صوص كاتشب</h3>
+                <p class="food-desc">
+                  
+                </p>
+                <div class="price-section">
+                  <div class="price-box w-full">
+                    <div class="flex items-center justify-start">
+                      <span class="price-current">2</span>
+                      <span class="price-currency">ريال</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </li>
+
+            <li class="card-food list-none item_wrap katchep">
+              <div class="food-image-container">
+                <img src="img/A الصوصات/A6.png" alt="صوص ثوم" class="food-image" />
+              </div>
+              <div class="food-info-container">
+                <span class="food-code-tag">كود : A6</span>
+                <h3 class="food-title">صوص ثوم</h3>
+                <p class="food-desc">
+                  
+                </p>
+                <div class="price-section">
+                  <div class="price-box w-full">
+                    <div class="flex items-center justify-start">
+                      <span class="price-current">2</span>
+                      <span class="price-currency">ريال</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </li>
+
+            <li class="card-food list-none item_wrap katchep">
+              <div class="food-image-container">
+                <img src="img/A الصوصات/A7.png" alt="صوص جبن سائل" class="food-image" />
+              </div>
+              <div class="food-info-container">
+                <span class="food-code-tag">كود : A7</span>
+                <h3 class="food-title">صوص جبن سائل</h3>
+                <p class="food-desc">
+                  
+                </p>
+                <div class="price-section">
+                  <div class="price-box w-full">
+                    <div class="flex items-center justify-start">
+                      <span class="price-current">2</span>
+                      <span class="price-currency">ريال</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </li>
+
+            <!--المشروبات R-->
+            <li class="card-food list-none item_wrap beverage">
+              <div class="food-image-container">
+                <img src="img/R المشروبات/R1.png" alt="ماء كبير" class="food-image" />
+              </div>
+              <div class="food-info-container">
+                <span class="food-code-tag">كود : R1</span>
+                <h3 class="food-title">ماء كبير</h3>
+                <p class="food-desc">
+                  
+                </p>
+                <div class="price-section">
+                  <div class="price-box w-full">
+                    <div class="flex items-center justify-start">
+                      <span class="price-current">1</span>
+                      <span class="price-currency">ريال</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </li>
+
+            <li class="card-food list-none item_wrap beverage">
+              <div class="food-image-container">
+                <img src="img/R المشروبات/R2.png" alt="عصير القبطان برتقال" class="food-image" />
+              </div>
+              <div class="food-info-container">
+                <span class="food-code-tag">كود : R2</span>
+                <h3 class="food-title">عصير القبطان برتقال</h3>
+                <p class="food-desc">
+                  
+                </p>
+                <div class="price-section">
+                  <div class="price-box w-full">
+                    <div class="flex items-center justify-start">
+                      <span class="price-current">2</span>
+                      <span class="price-currency">ريال</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </li>
+
+            <li class="card-food list-none item_wrap beverage">
+              <div class="food-image-container">
+                <img src="img/R المشروبات/R3.png" alt="عصير القبطان مشكل" class="food-image" />
+              </div>
+              <div class="food-info-container">
+                <span class="food-code-tag">كود : R3</span>
+                <h3 class="food-title">عصير القبطان مشكل</h3>
+                <p class="food-desc">
+                  
+                </p>
+                <div class="price-section">
+                  <div class="price-box w-full">
+                    <div class="flex items-center justify-start">
+                      <span class="price-current">2</span>
+                      <span class="price-currency">ريال</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </li>
+
+            <li class="card-food list-none item_wrap beverage">
+              <div class="food-image-container">
+                <img src="img/R المشروبات/R4.png" alt="بيبسي  كبير" class="food-image" />
+              </div>
+              <div class="food-info-container">
+                <span class="food-code-tag">كود : R4</span>
+                <h3 class="food-title">ببسي كبير</h3>
+                <p class="food-desc">
+                  
+                </p>
+                <div class="price-section">
+                  <div class="price-box w-full">
+                    <div class="flex items-center justify-start">
+                      <span class="price-current">3</span>
+                      <span class="price-currency">ريال</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </li>
+
+            <li class="card-food list-none item_wrap beverage">
+              <div class="food-image-container">
+                <img src="img/R المشروبات/R5.png" alt="بيبسي  صغير" class="food-image" />
+              </div>
+              <div class="food-info-container">
+                <span class="food-code-tag">كود : R5</span>
+                <h3 class="food-title">بيبسي  صغير</h3>
+                <p class="food-desc">
+                  
+                </p>
+                <div class="price-section">
+                  <div class="price-box w-full">
+                    <div class="flex items-center justify-start">
+                      <span class="price-current">2</span>
+                      <span class="price-currency">ريال</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </li>
+
+            <li class="card-food list-none item_wrap beverage">
+              <div class="food-image-container">
+                <img src="img/R المشروبات/R6.png" alt="حمضيات كبير" class="food-image" />
+              </div>
+              <div class="food-info-container">
+                <span class="food-code-tag">كود : R6</span>
+                <h3 class="food-title">حمضيات كبير</h3>
+                <p class="food-desc">
+                  
+                </p>
+                <div class="price-section">
+                  <div class="price-box w-full">
+                    <div class="flex items-center justify-start">
+                      <span class="price-current">3</span>
+                      <span class="price-currency">ريال</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </li>
+
+            <li class="card-food list-none item_wrap beverage">
+              <div class="food-image-container">
+                <img src="img/R المشروبات/R7.png" alt="حمضيات وسط" class="food-image" />
+              </div>
+              <div class="food-info-container">
+                <span class="food-code-tag">كود : R7</span>
+                <h3 class="food-title">حمضيات وسط</h3>
+                <p class="food-desc">
+                  
+                </p>
+                <div class="price-section">
+                  <div class="price-box w-full">
+                    <div class="flex items-center justify-start">
+                      <span class="price-current">2</span>
+                      <span class="price-currency">ريال</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </li>
+            
+            <li class="card-food list-none item_wrap beverage">
+              <div class="food-image-container">
+                <img src="img/R المشروبات/R8.png" alt="ديو" class="food-image" />
+              </div>
+              <div class="food-info-container">
+                <span class="food-code-tag">كود : R8</span>
+                <h3 class="food-title">ديو كبير</h3>
+                <p class="food-desc">
+                  
+                </p>
+                <div class="price-section">
+                  <div class="price-box w-full">
+                    <div class="flex items-center justify-start">
+                      <span class="price-current">3</span>
+                      <span class="price-currency">ريال</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </li>
+
+            <li class="card-food list-none item_wrap beverage">
+              <div class="food-image-container">
+                <img src="img/R المشروبات/R9.png" alt="ديو" class="food-image" />
+              </div>
+              <div class="food-info-container">
+                <span class="food-code-tag">كود : R9</span>
+                <h3 class="food-title">ديو صغير</h3>
+                <p class="food-desc">
+                  
+                </p>
+                <div class="price-section">
+                  <div class="price-box w-full">
+                    <div class="flex items-center justify-start">
+                      <span class="price-current">2</span>
+                      <span class="price-currency">ريال</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </li>
+            
+            <li class="card-food list-none item_wrap beverage">
+              <div class="food-image-container">
+                <img src="img/R المشروبات/R10.png" alt="سفن أب كبير" class="food-image" />
+              </div>
+              <div class="food-info-container">
+                <span class="food-code-tag">كود : R10</span>
+                <h3 class="food-title">سفن أب كبير</h3>
+                <p class="food-desc">
+                  
+                </p>
+                <div class="price-section">
+                  <div class="price-box w-full">
+                    <div class="flex items-center justify-start">
+                      <span class="price-current">3</span>
+                      <span class="price-currency">ريال</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </li>
+
+
+            <li class="card-food list-none item_wrap beverage">
+              <div class="food-image-container">
+                <img src="img/R المشروبات/R11.png" alt="سفن أب صغير" class="food-image" />
+              </div>
+              <div class="food-info-container">
+                <span class="food-code-tag">كود : R11</span>
+                <h3 class="food-title">سفن أب صغير</h3>
+                <p class="food-desc">
+                  
+                </p>
+                <div class="price-section">
+                  <div class="price-box w-full">
+                    <div class="flex items-center justify-start">
+                      <span class="price-current">2</span>
+                      <span class="price-currency">ريال</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </li>
+            
+          </ul>
+        </div>
+      </div>
+    </section>
+    <!--Footer Section-->
+   <footer class="footer-container">
+  <div class="footer-top-line"></div>
+  
+  <div class="container mx-auto px-4">
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-12 mb-12">
+      
+      <div class="flex flex-col items-center md:items-start text-center md:text-right">
+        <div class="flex items-center gap-4 mb-6">
+          <div class="footer-logo-wrapper">
+            <img src="img/1-Logo/MrShawrmaAlfahm_Logo.png" alt="Logo" class="w-full h-full object-cover rounded-full" />
+          </div>
+          <h2 class="footer-title">مستر شاورما الفحم</h2>
+        </div>
+        <p class="footer-text">
+          مستر شاورما الفحم… عنوان الطعم الحقيقي
+شاورما فحم متبلة صح، برجر دابل يشبع، وسندوتشات تخطفك من أول قضمة 👌🔥
+        </p>
+      </div>
+
+      <div class="flex flex-col items-center md:items-start">
+        <h3 class="footer-section-title">تواصل معنا</h3>
+        <ul class="space-y-4">
+
+          <li class="footer-link-item">
+            <i class="ri-phone-line text-[#fbbf24] text-xl"></i>
+            <span dir="ltr">0505527706</span>
+          </li>
+          <li class="footer-link-item">
+          <i class="ri-map-pin-2-line text-[#fbbf24] text-xl"></i>
+          <a href="https://www.google.com/maps/place/27%C2%B033'11.6%22N+41%C2%B040'51.0%22E/@27.5532142,41.6782643,17z/data=!3m1!4b1!4m4!3m3!8m2!3d27.5532142!4d41.6808392?hl=en&entry=ttu&g_ep=EgoyMDI2MDIxMC4wIKXMDSoASAFQAw%3D%3D" target="_blank" class="hover:text-[#fbbf24] transition-colors">موقعنا على الخريطة</a>
+          </li>
+        <li class="footer-link-item flex items-center gap-2">
+          <i class="ri-truck-fill text-[#fbbf24] text-xl"></i>
+          <span class="delivery-text">يوجد لدينا خدمة توصيل طلبات سريعة ومميزة</span>
+        </li>
+        </ul>
+      </div>
+
+      <div class="flex flex-col items-center md:items-start">
+        <h3 class="footer-section-title">تابعنا</h3>
+        <div class="flex gap-4 mb-8">
+          <a href="https://www.tiktok.com/@user150579619115?_r=1&_t=ZS-93rxj1Xemer" target="_blank" class="footer-social-icon">
+            <i class="ri-tiktok-line text-xl"></i>
+          </a>
+        </div>
+        <p class="footer-copyright">
+          © 2026 مطعم مستر شاورما الفحم. جميع الحقوق محفوظة.
+        </p>
+      </div>
+
+    </div>
+  </div>
+</footer>
+<div class="fixed bottom-6 w-full px-6 flex justify-between items-end pointer-events-none z-50">
+  
+  <button onclick="window.scrollTo({top: 0, behavior: 'smooth'})" 
+          class="floating-sub-btn btn-scroll-top pointer-events-auto dark:bg-slate-900/90" title="صعود للأعلى">
+    <i class="ri-arrow-up-line text-2xl"></i>
+  </button>
+  <div class="relative group pointer-events-auto">
+    <div class="floating-menu-items">
+      <a href="https://wa.me/+966505527706" target="_blank" 
+         class="floating-sub-btn btn-whatsapp" title="واتساب">
+        <i class="ri-whatsapp-line text-2xl"></i>
+      </a>
+      <a href="tel:+0505527706" 
+         class="floating-sub-btn btn-phone" title="اتصال">
+        <i class="ri-phone-line text-2xl"></i>
+      </a>
+    </div>
+    <button class="floating-menu-btn">
+      <i class="ri-customer-service-2-line text-3xl"></i>
+    </button>
+  </div>
+
+</div>
+    <script src="main.js"></script>
+  </body>
+</html>
